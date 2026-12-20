@@ -16,6 +16,7 @@ nav_order: 1
 * [Kanelbullar](Bakat/kanelbullar.md)
 * [Kolakakor](Bakat/kolakakor.md)
 * [Lussebullar](Bakat/lussebullar.md)
+* [Calle & Majsans mandelmusslor](Bakat/mandelmusslor.md)
 * [Pestosnurror](Bakat/pestosnurror.md)
 * [Pizza](Bakat/pizza.md)
 * [Surdegsbröd](Bakat/surdegsbröd.md)
