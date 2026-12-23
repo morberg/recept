@@ -124,6 +124,8 @@ nav_order: 1
 * [Cong you bing](Smått/cong-you-bing.md)
 * [Fläskpannkaka](Smått/fläskpannkaka.md)
 * [Färska vårrullar med dippsås](Smått/färska-vårrullar.md)
+* [Halländsk långkål (grönkål)](Smått/halländsk-långkål.md)
+* [Janssons frestelse](Smått/janssons-frestelse.md)
 * [Kallbryggt kaffe](Smått/kallbryggt-kaffe.md)
 * [Köttfärspaj](Smått/köttfärspaj.md)
 * [Ost- och skinkpaj](Smått/ost-och-skinkpaj.md)
