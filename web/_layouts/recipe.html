@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<div class="recipe-controls">
+  <button class="btn btn-outline" type="button" data-wake-lock aria-pressed="false">
+    Håll skärmen tänd
+  </button>
+  <span data-wake-lock-status aria-live="polite"></span>
+</div>
+
+{{ content }}
+
+<script src="{{ '/assets/keep-awake.js' | relative_url }}" defer></script>

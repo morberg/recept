@@ -245,7 +245,7 @@ def jekyll_file_header(input_file: str) -> str:
     # 'source/Fågel/kyckling.md -> Fågel
     parent = input_file.split("/")[1]
     output = f"""---
-layout: default
+layout: recipe
 title: {title}
 parent: {parent}
 ---

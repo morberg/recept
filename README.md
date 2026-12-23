@@ -51,6 +51,9 @@ Om man i "Settings" för github-projektet slår på GitHub Pages kan recepten un
 `docs` automatiskt publiceras. Det är påslaget för detta repository och du hittar
 resultatet på <https://morberg.github.io/recept/> .
 
+På receptsidorna finns en knapp för att hålla skärmen tänd medan receptet används.
+Funktionen kräver en webbläsare som stöder Screen Wake Lock API.
+
 Filen `index.md` behöver genereras för att få en innehållsförteckning. Detta sker
 automatiskt med github actions när du checkar in till github. Även katalogen `docs`, som
 innehåller filerna för webbversionen, behöver generas. Det sker också via github actions.

@@ -8,11 +8,13 @@ LATEX_FLAGS = --template=tools/recipe-template.tex \
 
 all: jekyll pdf
 
-jekyll: source/*/*.md source/* index.md
+jekyll: source/*/*.md source/* index.md tools/create-index.py web/_layouts/recipe.html web/assets/keep-awake.js
 	uv run tools/create-index.py create-docs
 	cp source/_config.yml docs/
 	cp source/*.png docs/
 	cp source/favicon.ico docs/
+	cp -R web/_layouts docs/
+	cp -R web/assets docs/
 
 pdf: pdf/receptsamling.pdf
 
