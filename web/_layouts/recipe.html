@@ -1,13 +1,16 @@
 ---
 layout: default
 ---
-<div class="recipe-controls">
-  <button class="btn btn-outline" type="button" data-wake-lock aria-pressed="false">
-    Håll skärmen tänd
-  </button>
-  <span data-wake-lock-status aria-live="polite"></span>
-</div>
-
+<link rel="stylesheet" href="{{ '/assets/recipe.css' | relative_url }}">
 {{ content }}
+
+<div class="recipe-controls">
+  <label class="wake-lock-toggle">
+    <input type="checkbox" role="switch" data-wake-lock>
+    <span class="wake-lock-toggle__track" aria-hidden="true"><span></span></span>
+    <span class="wake-lock-toggle__label">Håll skärmen tänd</span>
+  </label>
+  <span class="recipe-controls__status" data-wake-lock-status aria-live="polite"></span>
+</div>
 
 <script src="{{ '/assets/keep-awake.js' | relative_url }}" defer></script>
