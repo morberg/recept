@@ -1,11 +1,34 @@
 (() => {
-  const button = document.querySelector("[data-wake-lock]");
+  const toggle = document.querySelector("[data-wake-lock]");
+  const controls = document.querySelector(".recipe-controls");
   const status = document.querySelector("[data-wake-lock-status]");
 
-  if (!button || !status) return;
+  if (!toggle || !controls || !status) return;
+
+  const content = document.querySelector("#main-content main") ||
+    document.querySelector("main");
+  const title = content?.querySelector("h1");
+  const ingredientLists = content?.querySelectorAll("ul");
+  const lastIngredientList = ingredientLists?.[ingredientLists.length - 1];
+
+  if (lastIngredientList) {
+    const nextBlock = [...content.querySelectorAll("h2, h3, p, ol, ul")].find(
+      (element) =>
+        !lastIngredientList.contains(element) &&
+        (lastIngredientList.compareDocumentPosition(element) &
+          Node.DOCUMENT_POSITION_FOLLOWING),
+    );
+    if (nextBlock) {
+      nextBlock.insertAdjacentElement("beforebegin", controls);
+    } else {
+      lastIngredientList.insertAdjacentElement("afterend", controls);
+    }
+  } else if (title) {
+    title.insertAdjacentElement("afterend", controls);
+  }
 
   if (!("wakeLock" in navigator)) {
-    button.disabled = true;
+    toggle.disabled = true;
     status.textContent = "Skärmlås stöds inte i den här webbläsaren.";
     return;
   }
@@ -14,11 +37,8 @@
   let sentinel = null;
   let requesting = false;
 
-  const updateButton = () => {
-    button.setAttribute("aria-pressed", String(enabled));
-    button.textContent = enabled
-      ? "Sluta hålla skärmen tänd"
-      : "Håll skärmen tänd";
+  const updateToggle = () => {
+    toggle.checked = enabled;
   };
 
   const releaseLock = async (lock) => {
@@ -59,7 +79,7 @@
     } catch {
       if (enabled) {
         enabled = false;
-        updateButton();
+        updateToggle();
         status.textContent =
           "Det gick inte att hålla skärmen tänd. Kontrollera webbläsarens behörigheter och försök igen.";
       }
@@ -68,9 +88,8 @@
     }
   };
 
-  button.addEventListener("click", async () => {
-    enabled = !enabled;
-    updateButton();
+  toggle.addEventListener("change", async () => {
+    enabled = toggle.checked;
 
     if (enabled) {
       await acquireLock();
