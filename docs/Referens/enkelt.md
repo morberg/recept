@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Enklare mattips
 parent: Referens
 ---

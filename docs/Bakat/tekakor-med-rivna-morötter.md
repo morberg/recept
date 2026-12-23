@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Tekakor med rivna morötter
 parent: Bakat
 ---

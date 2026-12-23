@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Torsk med vitvinssås och friterad schalottenlök
 parent: Fisk
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Spagetti med fetaostbollar och tomatsås
 parent: Pasta
 ---

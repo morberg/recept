@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Pappardelle med harissa och svarta oliver
 parent: Pasta
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Ravioli med ricotta och spenat
 parent: Pasta
 ---

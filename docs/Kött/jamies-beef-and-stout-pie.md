@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Jamie's Beef and Stout pie
 parent: Kött
 ---

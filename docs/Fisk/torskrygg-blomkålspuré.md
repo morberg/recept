@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Torskrygg med blomkålspuré och brynt smör
 parent: Fisk
 ---

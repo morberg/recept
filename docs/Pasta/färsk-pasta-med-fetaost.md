@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Fylld färsk pasta med fetaost, spenat och solrosfrön
 parent: Pasta
 ---

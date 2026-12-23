@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Kallrökt lax med spetskålskräm
 parent: Fisk
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Lammstek med svartrots- och potatisgratäng
 parent: Kött
 ---

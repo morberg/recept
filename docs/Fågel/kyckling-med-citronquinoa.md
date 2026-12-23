@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Kyckling med citronquinoa och fikonsky
 parent: Fågel
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Spansk kikärtsgryta med tomat och ingefära
 parent: Vegetariskt
 ---

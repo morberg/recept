@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Chicken à la King
 parent: Fågel
 ---

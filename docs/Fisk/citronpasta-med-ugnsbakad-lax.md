@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Citrontagliatelle med ugnsbakad lax
 parent: Fisk
 ---

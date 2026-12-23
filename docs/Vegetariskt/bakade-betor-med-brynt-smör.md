@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Bakade betor med brynt hasselnöts- och misosmör
 parent: Vegetariskt
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Hälleflundra med pumpa
 parent: Fisk
 ---

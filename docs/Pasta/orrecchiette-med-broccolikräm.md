@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Orrecchiette med broccolikräm
 parent: Pasta
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Rotselleririsotto med trattkantareller och brysselkål
 parent: Vegetariskt
 ---

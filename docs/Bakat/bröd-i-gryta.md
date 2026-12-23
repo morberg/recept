@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Bröd i gryta
 parent: Bakat
 ---

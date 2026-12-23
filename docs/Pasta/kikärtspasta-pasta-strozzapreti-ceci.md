@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Kikärtspasta (Pasta Strozzapreti Ceci)
 parent: Pasta
 ---

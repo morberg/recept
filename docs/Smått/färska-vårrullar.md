@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Färska vårrullar med dippsås
 parent: Smått
 ---

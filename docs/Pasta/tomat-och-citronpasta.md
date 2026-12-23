@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Krämig tomat- och citronpasta
 parent: Pasta
 ---

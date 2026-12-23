@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Rostad purjolök med crème fraiche och sumak
 parent: Vegetariskt
 ---

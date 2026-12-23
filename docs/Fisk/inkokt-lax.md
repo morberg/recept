@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Inkokt lax med romsås och timjanmorötter
 parent: Fisk
 ---

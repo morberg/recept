@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Saltbakade rödbetor med mormorsdressing
 parent: Vegetariskt
 ---

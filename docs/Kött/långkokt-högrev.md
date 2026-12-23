@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Långkokt högrev med tillbehör
 parent: Kött
 ---

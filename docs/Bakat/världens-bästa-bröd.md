@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Världens bästa bröd
 parent: Bakat
 ---

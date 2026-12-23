@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Bulgogi i salladsblad
 parent: Kött
 ---

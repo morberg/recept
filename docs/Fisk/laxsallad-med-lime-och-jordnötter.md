@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Laxsallad med lime och jordnötter
 parent: Fisk
 ---

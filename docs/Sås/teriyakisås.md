@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Teriyakisås
 parent: Sås
 ---

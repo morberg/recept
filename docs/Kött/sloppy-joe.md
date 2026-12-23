@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Sloppy Joe med guacamole och picklad rödlök
 parent: Kött
 ---

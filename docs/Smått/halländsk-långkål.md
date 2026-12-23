@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Halländsk långkål (grönkål)
 parent: Smått
 ---

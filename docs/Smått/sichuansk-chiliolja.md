@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Sichuansk chiliolja
 parent: Smått
 ---

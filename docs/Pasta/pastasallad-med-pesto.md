@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Pastasallad med basilika- och spenatpesto
 parent: Pasta
 ---

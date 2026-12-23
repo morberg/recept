@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Fläskfilé med krämig polenta
 parent: Kött
 ---

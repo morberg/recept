@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Basilikapaj med fetaost och oliver
 parent: Smått
 ---

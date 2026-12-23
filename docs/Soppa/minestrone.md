@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Minestrone med pancetta och ägg
 parent: Soppa
 ---

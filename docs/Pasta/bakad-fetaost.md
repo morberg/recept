@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Pasta med bakad fetaost och tomater
 parent: Pasta
 ---

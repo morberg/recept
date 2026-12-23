@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Sorbet på frukt eller bär
 parent: Gott
 ---

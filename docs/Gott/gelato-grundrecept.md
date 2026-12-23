@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Gelato - grundrecept med några varianter
 parent: Gott
 ---

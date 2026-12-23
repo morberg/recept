@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Falukorv med blomkålspuré och grönsaker
 parent: Kött
 ---

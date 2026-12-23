@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Torskrygg med kantareller och picklad rödkål
 parent: Fisk
 ---

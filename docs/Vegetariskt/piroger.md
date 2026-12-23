@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Piroger med fetaost och spenat
 parent: Vegetariskt
 ---

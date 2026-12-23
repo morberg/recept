@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Ost- och skinkpaj
 parent: Smått
 ---

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Kycklinggratäng med jordnötter och sweet chili
 parent: Fågel
 ---

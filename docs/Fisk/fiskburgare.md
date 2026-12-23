@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Fiskburgare med cole slaw
 parent: Fisk
 ---

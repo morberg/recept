@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Stekt entrecôte eller ryggbiff
 parent: Kött
 ---

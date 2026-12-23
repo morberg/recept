@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Pannkakor
 parent: Smått
 ---

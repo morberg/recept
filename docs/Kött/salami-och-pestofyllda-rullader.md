@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Salami- och pestofyllda rullader
 parent: Kött
 ---

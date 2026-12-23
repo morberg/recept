@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Rödspätta Grenoble
 parent: Fisk
 ---

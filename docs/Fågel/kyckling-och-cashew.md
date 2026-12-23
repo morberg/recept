@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Kyckling (eller tofu) med cashewnötter
 parent: Fågel
 ---

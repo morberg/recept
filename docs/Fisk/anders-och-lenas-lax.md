@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: recipe
 title: Anders och Lenas Lax
 parent: Fisk
 ---
